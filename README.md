@@ -65,7 +65,7 @@ engaging user experience.
 ## Application Preview
 
 <p align="center">
-  <img src="./assets/chat-demo.webp" width="100%" alt="SyncPro SmartBot Application Interface"/>
+  <img src="./assets/chat-demo.webp.png" width="100%" alt="SyncPro SmartBot Application Interface"/>
 </p>
 
 <p align="center">
@@ -97,7 +97,7 @@ connects the Streamlit frontend with Google's Gemini
 API through a Python application.
 
 <p align="center">
-  <img src="./assets/architecture.svg" width="85%" alt="SyncPro SmartBot System Architecture"/>
+  <img src="./assets/architecture.svg.png" width="85%" alt="SyncPro SmartBot System Architecture"/>
 </p>
 
 <p align="center">
